@@ -4,4 +4,4 @@ title: About
 permalink: /about/
 ---
 
-his site has moved to https://richardgregory.dev/
+This site has moved to [richardgregory.dev/](https://richardgregory.dev/)
